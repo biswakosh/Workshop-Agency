@@ -24,6 +24,38 @@
 
 ---
 
+## 📸 Platform Previews & Screenshots
+
+### 🖥️ 1. Frontend Client-Facing Demos & Landing Pages
+*Experience stunning, responsive, and dynamic industry-specific landing pages tailored for high conversions.*
+
+<div align="center">
+  <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Frontend Client Dashboard & Landing Page Preview" width="100%" style="border-radius: 8px; border: 1px solid #334155;" />
+  <p><em>Interactive Client Homepage featuring live dynamic pricing cards, calculators, and service grids.</em></p>
+</div>
+
+---
+
+### ⚙️ 2. Admin CMS & Homepage Studio
+*Effortlessly manage themes, enable/disable demo templates, customize copy, and trigger 1-click flagship demo imports.*
+
+<div align="center">
+  <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Admin CMS Homepage Studio" width="100%" style="border-radius: 8px; border: 1px solid #334155;" />
+  <p><em>Admin CMS Homepage Studio for managing 29+ industry presets and multi-page/single-page modes.</em></p>
+</div>
+
+---
+
+### 📊 3. Enterprise ERP & Business Operations Backend
+*Replace multiple disjointed SaaS subscriptions with integrated CRM, HRM, payroll, inventory, and ledger accounting.*
+
+<div align="center">
+  <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1200&q=80" alt="Enterprise ERP & Financial Ledger Backend" width="100%" style="border-radius: 8px; border: 1px solid #334155;" />
+  <p><em>Enterprise ERP Backend showing real-time ledger accounting, invoices, employee payroll, and support tickets.</em></p>
+</div>
+
+---
+
 ## 🚀 Executive Summary
 
 **Workshop Desk** is a revolutionary, production-ready open-source platform designed to bridge the gap between high-end marketing agency landing pages and heavy enterprise ERP infrastructure. Whether you are launching a remote staffing agency, a fintech treasury terminal, a clean-tech microgrid enterprise, or a digital consulting firm, Workshop Desk provides the architectural foundation right out of the box.
