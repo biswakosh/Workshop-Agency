@@ -1,0 +1,1528 @@
+VRDesk — Complete Virtual Assistant Startup Website Demo
+
+Platform: Workshop IT / Workshop CMS
+
+1. Project Mission
+
+Build a complete, professional, responsive, production-oriented website demo named VRDesk for the existing Workshop IT / Workshop CMS platform.
+
+VRDesk is a virtual assistant startup that provides remote business services to companies, entrepreneurs, agencies, startups, and e-commerce businesses worldwide.
+
+The website must demonstrate how an individual virtual assistant or a small remote team can start a business from home, a coworking space, or a private office and provide digital services to clients in any country.
+
+The demo must include a complete public-facing business website, realistic sample content, editable service catalogs, pricing plans, client inquiry forms, consultation booking, virtual assistant recruitment, and comprehensive integration with the existing Workshop CMS.
+
+This is not merely a landing page or static UI template. Build a reusable website demo with functional CMS integration, real data persistence using the existing architecture, and an import workflow suitable for other Workshop CMS users.
+
+2. Mandatory Repository Inspection
+
+Before writing or modifying code, inspect the existing Workshop IT repository:
+
+https://github.com/biswakosh/Workshop-IT
+
+If repository access is unavailable in the current development environment, inspect the project files already provided and request or use an available local checkout. Do not invent the existing technology stack.
+
+Identify:
+
+Frontend framework and routing system.
+
+Backend framework and API structure.
+
+Database and existing data models.
+
+Authentication and user permissions.
+
+Existing CMS dashboard and page builder.
+
+Theme and template systems.
+
+Media upload and asset management.
+
+Demo registration and demo import mechanisms.
+
+Form processing and notification infrastructure.
+
+Existing reusable UI components.
+
+Deployment configuration and environment variables.
+
+Prepare a brief implementation plan based on the actual architecture, then proceed with development.
+
+Reuse existing components, services, database models, and conventions whenever possible. Do not create a separate CMS, duplicate existing functionality, or replace working project architecture unnecessarily.
+
+3. Brand Identity
+
+Official brand: VRDesk
+
+Business category: Virtual Assistant Startup / Remote Business Support Agency
+
+Tagline: Your Remote Team. Your Business Advantage.
+
+Brand positioning: Professional, dependable, flexible remote assistance for businesses worldwide.
+
+Target audience:
+
+Entrepreneurs and solo founders.
+
+Small and medium-sized businesses.
+
+Startups.
+
+E-commerce businesses.
+
+Marketing and creative agencies.
+
+Coaches and consultants.
+
+Real estate businesses needing remote administrative support.
+
+SaaS companies and digital businesses.
+
+International companies seeking remote operational support.
+
+Create an original, professional VRDesk logo using a distinctive wordmark and a simple geometric or desk-inspired symbol. Do not copy existing company branding.
+
+Replace any previous or placeholder brand names with VRDesk across all website pages, metadata, demo records, theme settings, and documentation.
+
+4. Visual Design and User Experience
+
+Create a premium, modern, trustworthy digital-services website.
+
+Design direction:
+
+Clean SaaS-inspired business design.
+
+White and light-gray surfaces.
+
+Deep navy or charcoal typography.
+
+Restrained blue or teal accents.
+
+Strong visual hierarchy.
+
+Consistent spacing and typography.
+
+Professional workspace photography.
+
+Elegant service cards.
+
+Subtle borders and shadows.
+
+Refined hover effects and lightweight animations.
+
+Clear calls to action.
+
+Accessible forms and navigation.
+
+Use a cohesive design system with reusable color tokens, typography, buttons, cards, forms, section spacing, border radii, and responsive breakpoints.
+
+Provide a polished desktop experience and fully responsive tablet and mobile layouts.
+
+Use realistic, licensed or approved images. If image assets are unavailable, use appropriate placeholders that can be replaced through the CMS.
+
+Avoid excessive gradients, unnecessary animations, cluttered layouts, and generic template styling.
+
+5. Global Website Structure
+
+Build the following public-facing pages:
+
+Home
+
+About VRDesk
+
+Services
+
+Individual Service Details
+
+Pricing and Packages
+
+Industries We Serve
+
+How It Works
+
+Portfolio / Case Studies
+
+Our Team
+
+Become a Virtual Assistant
+
+Book a Consultation
+
+Request a Quote
+
+Contact Us
+
+Blog / Resources
+
+Frequently Asked Questions
+
+Privacy Policy
+
+Terms of Service
+
+Service Agreement Template
+
+Cookie Preferences, where applicable
+
+Search Results
+
+Custom 404 Page
+
+Form Submission Confirmation Pages
+
+All page content, navigation labels, CTAs, images, and relevant metadata should be editable through Workshop CMS.
+
+6. Homepage Design
+
+Create a complete homepage designed to convert visitors into potential clients.
+
+Announcement Bar
+
+Include a configurable announcement, for example:
+
+“Need help growing your business? Book a free discovery call.”
+
+Allow administrators to edit or disable the announcement.
+
+Header
+
+Include:
+
+VRDesk logo.
+
+Home.
+
+Services dropdown.
+
+How It Works.
+
+Pricing.
+
+Industries.
+
+About.
+
+Resources.
+
+Contact.
+
+Primary CTA: “Hire a Virtual Assistant”.
+
+Add a mobile navigation menu and an optional secondary CTA for virtual assistant applicants.
+
+Hero Section
+
+Headline:
+
+“Get More Done. Grow Your Business with Remote Virtual Assistants.”
+
+Supporting description:
+
+“VRDesk helps businesses worldwide save time and simplify daily operations with reliable remote support for administration, customer service, digital marketing, e-commerce, research, and business operations.”
+
+Primary CTA: “Hire a Virtual Assistant”
+
+Secondary CTA: “Explore Our Services”
+
+Include a professional visual showing remote work, digital collaboration, or a modern virtual assistant workspace.
+
+Add a concise supporting line:
+
+“Flexible remote support for businesses, wherever you work.”
+
+Do not use fabricated client counts, customer logos, or performance claims as verified facts.
+
+Trust and Value Proposition
+
+Create an editable section explaining the benefits of working with VRDesk:
+
+Flexible remote support.
+
+Scalable service packages.
+
+Organized workflows.
+
+Clear communication.
+
+Digital-first collaboration.
+
+Support tailored to business needs.
+
+Use non-numeric value propositions unless verified data is available.
+
+Services Overview
+
+Display attractive cards for the major service categories, each containing:
+
+Icon or image.
+
+Service title.
+
+Short description.
+
+Key deliverables.
+
+“Explore Service” CTA.
+
+How It Works
+
+Show a four-step process:
+
+Tell Us What You Need.
+
+Choose Your Support Plan.
+
+Meet Your Virtual Assistant.
+
+Work, Review, and Grow.
+
+Explain that service scope, working hours, access permissions, and deliverables are agreed upon before work begins.
+
+Industries We Serve
+
+Include editable cards for:
+
+E-commerce.
+
+SaaS and technology.
+
+Marketing agencies.
+
+Consulting and coaching.
+
+Professional services.
+
+Real estate administration.
+
+Online education.
+
+Small businesses and startups.
+
+Featured Pricing
+
+Show a concise overview of the available packages with a link to the full pricing page.
+
+Portfolio and Case Studies
+
+Display selected demonstration projects, clearly labeled as fictional examples until replaced with genuine client work.
+
+Testimonials
+
+Include editable testimonial components. All initial sample testimonials must be clearly identified as fictional demo content and must not be presented as genuine customer endorsements.
+
+FAQ
+
+Add frequently asked questions with an accessible accordion.
+
+Final CTA
+
+Headline:
+
+“Ready to Spend Less Time on Repetitive Tasks?”
+
+Supporting text:
+
+“Discover how remote assistance can help you focus on the work that matters most.”
+
+CTA: “Book a Free Consultation”
+
+Footer
+
+Include:
+
+VRDesk logo and short description.
+
+Services navigation.
+
+Company navigation.
+
+Resources.
+
+Contact details.
+
+Social media links.
+
+Newsletter subscription.
+
+Privacy and terms links.
+
+Copyright year generated dynamically where supported.
+
+7. Complete Remote Service Catalog
+
+Build a CMS-driven service catalog with individual service pages.
+
+Every service page should support a title, slug, description, featured image, deliverables, benefits, target audience, workflow, pricing, FAQs, related services, CTA, and SEO fields.
+
+Category A: Administrative Virtual Assistance
+
+Services:
+
+Email inbox organization.
+
+Calendar and appointment management.
+
+Online meeting coordination.
+
+Document formatting.
+
+Spreadsheet maintenance.
+
+Data entry.
+
+Digital file organization.
+
+Online research.
+
+Travel research and itinerary preparation.
+
+Task tracking and administrative coordination.
+
+Meeting agenda preparation.
+
+Follow-up reminders.
+
+Category B: Executive and Personal Assistance
+
+Services:
+
+Remote executive assistance.
+
+Executive scheduling.
+
+Digital document preparation.
+
+Online appointment coordination.
+
+Personal scheduling.
+
+Research and information organization.
+
+Confidential administrative assistance.
+
+Category C: Customer Support
+
+Services:
+
+Email support.
+
+Live chat support.
+
+Helpdesk ticket management.
+
+Customer inquiry handling.
+
+Order-status communication.
+
+FAQ and knowledge-base updates.
+
+Customer feedback organization.
+
+CRM-based customer follow-ups.
+
+Specify the operating hours, supported channels, escalation procedures, and service limits for each plan.
+
+Do not advertise 24/7 support unless the appropriate staffing and service configuration actually exist.
+
+Category D: Social Media and Marketing Support
+
+Services:
+
+Social media scheduling.
+
+Caption writing.
+
+Content calendar management.
+
+Comment and message moderation.
+
+Basic campaign coordination.
+
+Competitor research.
+
+Newsletter preparation.
+
+Marketing report formatting.
+
+Lead research.
+
+Content repurposing.
+
+Paid advertising management should be an optional, separately defined service.
+
+Category E: Content and Creative Assistance
+
+Services:
+
+Blog formatting and publishing.
+
+Website content updates.
+
+Proofreading.
+
+Basic editing.
+
+Product descriptions.
+
+Presentation design.
+
+Canva-based graphics.
+
+Basic image editing.
+
+Short-form video editing.
+
+Subtitle preparation.
+
+Caption generation.
+
+Content repurposing.
+
+Ensure that all content and media use is appropriately authorized.
+
+Category F: E-commerce Assistance
+
+Services:
+
+Product listing creation.
+
+Product description updates.
+
+Catalog management.
+
+Online order administration.
+
+Customer inquiry handling.
+
+Inventory record updates.
+
+Returns and refund request coordination.
+
+Marketplace listing management.
+
+Shopify and WooCommerce assistance.
+
+Exclude physical packing, shipping, warehousing, and physical inventory handling from the remote service catalog.
+
+Category G: CRM, Sales and Lead Generation
+
+Services:
+
+Prospect research.
+
+Business lead list organization.
+
+CRM data entry.
+
+Lead qualification using client-approved criteria.
+
+Sales pipeline updates.
+
+Follow-up scheduling.
+
+Meeting booking.
+
+Proposal formatting.
+
+Sales activity reporting.
+
+Require lawful data sourcing and compliance with applicable privacy and anti-spam rules.
+
+Category H: Website and CMS Assistance
+
+Services:
+
+Website content publishing.
+
+Blog management.
+
+Page and image updates.
+
+WordPress administration.
+
+CMS content entry.
+
+Website quality checks.
+
+Broken-link checks.
+
+Online catalog updates.
+
+Basic website support.
+
+Advanced programming, security testing, and infrastructure administration must be offered only as separately defined specialist services.
+
+Category I: Bookkeeping Administration
+
+Services:
+
+Invoice preparation.
+
+Expense record entry.
+
+Receipt organization.
+
+Accounts receivable tracking.
+
+Payment reminder preparation.
+
+Spreadsheet maintenance.
+
+Financial document organization.
+
+Bookkeeping software data entry.
+
+Clearly distinguish administrative bookkeeping support from regulated accounting, tax, legal, or financial advisory work.
+
+Category J: Research and Data Services
+
+Services:
+
+Internet research.
+
+Market research support.
+
+Competitor analysis.
+
+Data collection from permitted sources.
+
+Data cleaning and formatting.
+
+Spreadsheet preparation.
+
+Survey response organization.
+
+Research summaries.
+
+Report formatting.
+
+Category K: AI-Assisted Virtual Assistance
+
+Services:
+
+AI-assisted drafting.
+
+Meeting transcription and summaries.
+
+Knowledge-base preparation.
+
+Research organization.
+
+AI chatbot content preparation.
+
+Workflow automation.
+
+Repetitive task automation.
+
+Prompt and workflow documentation.
+
+AI-supported content organization.
+
+Use human review, client authorization, privacy protection, and appropriate disclosure for AI-assisted work.
+
+8. Pricing and Service Packages
+
+Create a pricing page with editable demonstration packages.
+
+Starter Desk
+
+Illustrative price: $199/month.
+
+Up to 10 support hours.
+
+Suitable for individuals and small businesses.
+
+Basic administrative support.
+
+Growth Desk
+
+Illustrative price: $499/month.
+
+Up to 30 support hours.
+
+Administrative and selected operational assistance.
+
+Business Desk
+
+Illustrative price: $899/month.
+
+Up to 60 support hours.
+
+Broader ongoing support within an agreed service scope.
+
+Dedicated Support
+
+Custom quotation.
+
+Custom hours and service scope.
+
+Designed for businesses needing specialized or expanded support.
+
+These are demonstration prices, not verified market rates or guaranteed commercial offers.
+
+Allow administrators to configure:
+
+Package names.
+
+Prices and currency.
+
+Billing interval.
+
+Included hours.
+
+Included services.
+
+Additional-hour rates.
+
+Minimum commitments.
+
+Cancellation conditions.
+
+Featured-plan designation.
+
+Display order.
+
+Visibility.
+
+CTA text and destination.
+
+Also support hourly work, one-time projects, monthly retainers, and custom proposals.
+
+Make it clear which services are included in each plan. Do not promise unlimited support or unconfigured benefits.
+
+9. Industries We Serve
+
+Create an editable industry directory.
+
+Each industry page should include:
+
+Industry overview.
+
+Common administrative challenges.
+
+Relevant VRDesk services.
+
+Example workflows.
+
+Suitable service packages.
+
+Related articles.
+
+CTA to request a consultation.
+
+Initially include:
+
+E-commerce and online retail.
+
+SaaS and technology.
+
+Digital marketing agencies.
+
+Consulting and coaching.
+
+Real estate administration.
+
+Professional services.
+
+Online education.
+
+Small businesses and startups.
+
+Do not claim specialist regulatory expertise without qualified personnel and supporting evidence.
+
+10. How It Works
+
+Build a dedicated process page describing the customer journey:
+
+Discovery: Understand the business, tasks, objectives, and budget.
+
+Service Selection: Define scope, hours, deliverables, and communication channels.
+
+Onboarding: Establish approved accounts, access permissions, instructions, and deadlines.
+
+Service Delivery: Complete tasks remotely using agreed workflows.
+
+Review: Track deliverables, receive feedback, and address issues.
+
+Growth: Adjust service hours or scope when required.
+
+Include a downloadable or editable onboarding checklist if supported by the CMS.
+
+11. Portfolio and Case Studies
+
+Create a portfolio management system with:
+
+Project title.
+
+Industry.
+
+Project description.
+
+Challenge.
+
+Services provided.
+
+Workflow.
+
+Deliverables.
+
+Illustrative results.
+
+Images.
+
+Related services.
+
+CTA.
+
+Seed the demo with three fictional sample projects:
+
+E-commerce catalog administration.
+
+Customer support inbox organization.
+
+Social media content scheduling.
+
+Label all sample projects as demonstrations. Never present fictional outcomes as verified client results.
+
+12. About and Team Pages
+
+The About page should contain:
+
+Company introduction.
+
+Mission and vision.
+
+Business values.
+
+Remote-first service philosophy.
+
+Quality assurance approach.
+
+Communication and confidentiality principles.
+
+CTA.
+
+The Team page should support:
+
+Name.
+
+Job title.
+
+Biography.
+
+Skills.
+
+Languages.
+
+Profile image.
+
+Optional professional links.
+
+Publication visibility.
+
+Use fictional placeholder profiles until real team information is provided.
+
+13. Become a Virtual Assistant
+
+Create a dedicated recruitment landing page for people who want to apply to work with VRDesk.
+
+Include:
+
+Introduction to remote assistant work.
+
+Relevant skill categories.
+
+Expected professionalism and communication standards.
+
+Application process.
+
+Frequently asked questions.
+
+Application form.
+
+The form should support:
+
+Full name.
+
+Email.
+
+Optional phone.
+
+Skills and service categories.
+
+Work experience.
+
+Language proficiency.
+
+Availability and time zone.
+
+Portfolio URL.
+
+Optional CV or résumé upload.
+
+Optional professional profile links.
+
+Consent to applicable privacy terms.
+
+Store applications securely and restrict access to authorized administrators.
+
+Provide application statuses such as New, Under Review, Shortlisted, Accepted, Rejected, and Archived.
+
+Do not promise guaranteed employment, income, or client assignments.
+
+14. Client Inquiry, Quote and Booking System
+
+Implement three separate, functional conversion flows.
+
+A. General Contact Form
+
+Fields:
+
+Name.
+
+Email.
+
+Company name, optional.
+
+Subject.
+
+Message.
+
+Optional service interest.
+
+Privacy acknowledgment where applicable.
+
+B. Request a Quote
+
+Fields:
+
+Name and business email.
+
+Company.
+
+Requested services.
+
+Business website, optional.
+
+Estimated workload.
+
+Preferred engagement model.
+
+Budget range, optional.
+
+Desired start date.
+
+Time zone.
+
+Additional requirements.
+
+C. Consultation Booking
+
+Fields:
+
+Name.
+
+Email.
+
+Optional phone.
+
+Service interest.
+
+Preferred date.
+
+Available time slot.
+
+Time zone.
+
+Meeting format.
+
+Notes.
+
+Booking requirements:
+
+Persist bookings in the database.
+
+Use actual configured availability.
+
+Prevent conflicting appointments.
+
+Support pending, confirmed, cancelled, and completed states.
+
+Provide a confirmation page.
+
+Send notifications only when the required provider is configured.
+
+Never claim a booking is confirmed until the save operation succeeds.
+
+Add spam protection, server-side validation, rate limiting, useful error messages, and duplicate-submission protection.
+
+15. Lead Management and CRM Features
+
+Within the Workshop CMS admin panel, implement a lead management section using the existing application architecture.
+
+Include:
+
+Lead list and search.
+
+Filters by date, service, and status.
+
+Lead details.
+
+Contact information.
+
+Requested services.
+
+Source page.
+
+Submission timestamp.
+
+Internal notes.
+
+Assigned staff member, if supported.
+
+Follow-up date.
+
+Status tracking.
+
+CSV export for authorized users.
+
+Suggested lead statuses:
+
+New.
+
+Contacted.
+
+Qualified.
+
+Proposal Sent.
+
+Converted.
+
+Closed / Not Proceeding.
+
+Restrict access to personal information according to user roles.
+
+Do not present a lead inquiry as a completed sale.
+
+16. Blog and Resource Center
+
+Build a fully manageable blog.
+
+Features:
+
+Blog index.
+
+Article detail pages.
+
+Categories and tags.
+
+Search.
+
+Pagination.
+
+Featured images.
+
+Author profiles.
+
+Publication dates.
+
+Reading-time estimate.
+
+Related posts.
+
+Social sharing.
+
+Draft, scheduled, published, and archived states.
+
+SEO metadata.
+
+Seed the demo with at least five useful articles:
+
+How to Delegate Your First 10 Business Tasks.
+
+Virtual Assistant vs. In-House Employee.
+
+How Remote Customer Support Works.
+
+Building an Efficient Remote Workflow.
+
+Choosing the Right Virtual Assistant Service Package.
+
+Treat sample articles as editable demonstration content.
+
+17. FAQ and Legal Pages
+
+Provide editable FAQ content addressing:
+
+What is a virtual assistant?
+
+Which tasks can be completed remotely?
+
+How does hiring work?
+
+How are support hours tracked?
+
+Which tools can assistants use?
+
+Can service plans be customized?
+
+How is confidential information handled?
+
+How are payments and cancellations managed?
+
+What happens when more hours are needed?
+
+How does the consultation process work?
+
+Include editable legal templates for privacy, terms, service agreements, and cookie preferences where applicable.
+
+Legal templates must be reviewed and adapted to the actual business, jurisdiction, and data-processing practices. Do not claim legal compliance has been independently verified.
+
+18. Workshop CMS Admin Panel Integration
+
+All supported content must be manageable through the existing CMS.
+
+Dashboard
+
+Recent inquiries.
+
+Lead status overview.
+
+Upcoming consultations.
+
+Published services.
+
+Blog content overview.
+
+Recent administrative activity.
+
+Use actual persisted data. Do not hardcode operational statistics.
+
+Page Management
+
+Create, edit, duplicate, and delete permitted pages.
+
+Select templates.
+
+Manage reusable page sections.
+
+Reorder sections.
+
+Edit headings, text, images, buttons, and links.
+
+Preview desktop, tablet, and mobile layouts.
+
+Save drafts and publish content.
+
+If the CMS already has a page builder, register VRDesk components as reusable blocks rather than building a parallel editor.
+
+Service Management
+
+Create and edit services.
+
+Assign categories.
+
+Manage features and deliverables.
+
+Configure prices and related services.
+
+Manage FAQs and images.
+
+Configure SEO fields.
+
+Publish, unpublish, reorder, or archive services.
+
+Pricing Management
+
+Manage plans.
+
+Configure currencies.
+
+Set prices and included hours.
+
+Edit features and conditions.
+
+Set display order and visibility.
+
+Blog Management
+
+Manage articles, categories, tags, and authors.
+
+Upload featured images.
+
+Preview articles.
+
+Configure publication status and SEO fields.
+
+Media Management
+
+Reuse the existing media library.
+
+Upload and select approved assets.
+
+Manage alt text and captions.
+
+Validate file types and sizes.
+
+Preserve correct media references during demo import.
+
+Navigation and Footer
+
+Edit menu labels.
+
+Add, remove, reorder, and nest navigation items.
+
+Configure CTA buttons.
+
+Manage footer columns.
+
+Update contact details and social links.
+
+Theme and Branding
+
+Edit the logo and favicon.
+
+Customize colors and typography.
+
+Configure buttons and layout tokens.
+
+Edit global business information.
+
+Preview responsive layouts.
+
+Forms, Leads and Recruitment
+
+Configure form fields.
+
+Review submissions.
+
+Track leads and applications.
+
+Add internal notes.
+
+Update statuses.
+
+Export permitted data.
+
+Configure notification recipients.
+
+Booking Management
+
+Set working hours.
+
+Configure time zone.
+
+Set appointment duration and buffers.
+
+Review and manage appointments.
+
+Prevent double bookings.
+
+Configure confirmation and cancellation rules.
+
+SEO Settings
+
+Page titles.
+
+Meta descriptions.
+
+URL slugs.
+
+Canonical URLs.
+
+Open Graph images.
+
+Sitemap support.
+
+Robots directives.
+
+Appropriate structured data.
+
+Redirects, where supported.
+
+Global Settings
+
+Business name.
+
+Contact details.
+
+Currency.
+
+Locale.
+
+Time zone.
+
+Social links.
+
+Notification configuration.
+
+Privacy and retention settings.
+
+Optional integration credentials.
+
+19. Demo Registration and Import System
+
+Register VRDesk in the existing Workshop CMS demo library.
+
+Demo name: VRDesk — Virtual Assistant Startup
+
+Category: Business Services
+
+Short description: A complete, customizable website demo for launching a remote virtual assistant business and serving clients worldwide.
+
+Demo features:
+
+Modern responsive business website.
+
+Remote service catalog.
+
+Editable pricing packages.
+
+Client inquiry and quote forms.
+
+Consultation booking.
+
+Virtual assistant recruitment.
+
+Blog and portfolio.
+
+CMS-managed content.
+
+Theme customization.
+
+SEO settings.
+
+Implement the import process through the existing demo importer.
+
+Required workflow:
+
+Display the demo in the CMS demo library.
+
+Show preview images and included features.
+
+Provide a preview option.
+
+Require explicit user action to import.
+
+Show an import summary.
+
+Import supported pages, content, services, pricing, navigation, settings, and media.
+
+Preserve internal links and media references.
+
+Report successful and failed import operations.
+
+Provide cleanup or rollback where the existing architecture permits.
+
+Use the existing content models and tenant boundaries.
+
+Do not overwrite existing websites or delete user-created content without explicit authorization. Detect duplicate imports where practical and make repeated imports predictable.
+
+If a demo registry or importer already exists, extend it instead of creating a separate mechanism.
+
+20. Database and Data Integrity
+
+Use the existing database and persistence layer.
+
+Before adding tables or models, determine whether equivalent entities already exist.
+
+Required logical entities may include:
+
+Services and service categories.
+
+Pricing plans.
+
+Lead inquiries.
+
+Consultation bookings.
+
+Recruitment applications.
+
+Blog articles.
+
+Portfolio projects.
+
+Team profiles.
+
+FAQs.
+
+Business settings.
+
+Use existing page and media models where possible.
+
+Implement appropriate validation, timestamps, relationships, indexes, permissions, and migration procedures according to the project's conventions.
+
+Do not use hardcoded arrays or browser-only storage as a substitute for required production persistence.
+
+Do not expose sensitive data through public endpoints.
+
+21. Optional Integrations
+
+Design integration points for:
+
+Email delivery.
+
+Calendar scheduling.
+
+Online meeting links.
+
+WhatsApp contact.
+
+Newsletter providers.
+
+Analytics.
+
+Payment processing.
+
+External CRM systems.
+
+Only activate integrations when the relevant provider is configured.
+
+Keep secrets server-side and use the existing environment configuration. Do not expose private API keys in frontend bundles.
+
+If an integration is unavailable, provide a clear setup requirement rather than displaying a false success message.
+
+Payment processing is optional and must not be represented as functional until a real payment gateway has been configured and tested.
+
+22. Security, Privacy and Accessibility
+
+Implement security and privacy measures consistent with the existing framework:
+
+Server-side form validation.
+
+Input sanitization and output escaping.
+
+Protection against XSS and applicable CSRF attacks.
+
+Parameterized database operations.
+
+Role-based access control.
+
+Secure authentication.
+
+Rate limiting and spam protection.
+
+Safe file uploads.
+
+Restricted access to recruitment documents.
+
+Data minimization and configurable retention.
+
+Secure handling of client credentials.
+
+Accessible form labels and error messages.
+
+Keyboard navigation and focus indicators.
+
+Appropriate color contrast.
+
+Semantic page structure.
+
+Responsive layouts.
+
+Privacy-conscious analytics and consent controls where applicable.
+
+Assistants must only access client accounts and information with proper authorization.
+
+23. Performance and SEO
+
+Ensure that the website:
+
+Loads efficiently.
+
+Uses optimized responsive images.
+
+Implements lazy loading where appropriate.
+
+Avoids unnecessary JavaScript.
+
+Uses clean and stable URLs.
+
+Provides page-specific metadata.
+
+Generates appropriate sitemap and robots configuration.
+
+Includes descriptive image alt text.
+
+Uses accessible headings.
+
+Provides social sharing previews.
+
+Avoids broken internal links.
+
+Do not promise a specific performance score before actual testing.
+
+24. Implementation Phases
+
+Phase 1 — Audit
+Inspect the repository, identify existing modules, and prepare an implementation plan.
+
+Phase 2 — Foundation
+Create the VRDesk brand system, reusable UI components, page templates, and demo content structure.
+
+Phase 3 — Public Website
+Implement all public pages, navigation, service pages, pricing, blog, portfolio, and conversion flows.
+
+Phase 4 — Functional Features
+Implement persistent inquiries, quote requests, bookings, recruitment applications, and administrative management.
+
+Phase 5 — CMS Integration
+Connect content management, theme settings, media library, SEO, and existing demo-import functionality.
+
+Phase 6 — Testing
+Test forms, data persistence, authorization, responsive layouts, booking conflicts, content editing, and demo import.
+
+Phase 7 — Delivery
+Document the completed implementation, setup requirements, optional integrations, limitations, and deployment instructions.
+
+25. Final Acceptance Criteria
+
+The project is complete when:
+
+The brand name VRDesk is used consistently.
+
+The website clearly represents a remote virtual assistant startup.
+
+All core services are relevant to work that can be delivered remotely.
+
+All required public pages are implemented.
+
+The website works on desktop, tablet, and mobile.
+
+Administrators can manage supported content through Workshop CMS.
+
+Service and pricing changes appear correctly on the public website.
+
+Contact and quote forms persist valid submissions.
+
+Consultation bookings use real persisted data and prevent conflicts.
+
+Recruitment applications are securely stored and manageable.
+
+The blog and portfolio are CMS-driven.
+
+The demo is registered and importable through the existing CMS workflow.
+
+Existing website content is not silently destroyed during import.
+
+Primary navigation and CTA buttons function correctly.
+
+Forms display accurate success and failure states.
+
+Security, accessibility, and SEO basics are implemented.
+
+Tests and setup documentation are provided.
+
+Any incomplete feature or external dependency is explicitly documented.
+
+Final Instruction to the Development Agent
+
+Start by auditing the existing Workshop IT repository. Then implement VRDesk as a complete, reusable Virtual Assistant Startup website demo integrated with Workshop CMS.
+
+Do not stop after creating a mockup, a static homepage, or a collection of disconnected pages.
+
+Deliver a coherent website with reusable components, real content management, persistent business inquiries, service and pricing management, recruitment and consultation workflows, and a safe demo-import process.
+
+Prioritize working functionality, maintainability, responsive design, and compatibility with the existing project architecture.
+
+Do not claim any functionality is complete until it has been implemented and verified. If a requirement depends on unavailable infrastructure, identify that dependency and provide a clear setup path.

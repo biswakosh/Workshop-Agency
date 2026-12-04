@@ -1,0 +1,32 @@
+# Workshop iT — public_html / Apache Reverse Proxy & Security Template
+# Place in public_html when deploying behind Apache / cPanel / LiteSpeed
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Block direct web access to server data, secrets, installation locks, and source configs
+  RewriteRule ^data/ - [F,L]
+  RewriteRule ^server/ - [F,L]
+  RewriteRule ^scripts/ - [F,L]
+  RewriteRule ^(\.env|\.git|package\.json|package-lock\.json|tsconfig\.json) - [F,L]
+
+  # Forward API and dynamic SPA traffic to the Workshop iT Node.js process on port 3000
+  # (Uncomment if using Apache mod_proxy on shared/VPS hosting)
+  # RewriteCond %{REQUEST_URI} ^/api/ [OR]
+  # RewriteCond %{REQUEST_FILENAME} !-f
+  # RewriteRule ^(.*)$ http://127.0.0.1:3000/$1 [P,L]
+
+  # Static SPA fallback when serving dist/ directly
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# Disable directory browsing
+Options -Indexes

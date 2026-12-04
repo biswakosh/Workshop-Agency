@@ -1,0 +1,8 @@
+{
+  "name": "Workshop-IT - Business Consulting & Agency Platform",
+  "description": "Comprehensive business consulting and agency platform with portfolio case studies, services, career openings, pricing packages, team directory, blog, and client inquiry management.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
